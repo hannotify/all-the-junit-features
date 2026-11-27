@@ -16,5 +16,4 @@
 </tr>
 </table>
 
-<img data-src="img/logos/info-support.png" width="30%" class="no-background" style="vertical-align: middle; margin-right: 2em">
-<img data-src="img/logos/jfokus.png" width="18%" class="no-background" style="vertical-align: middle"/>
+<img data-src="img/logos/jfokus.svg" width="40%" class="no-background" style="vertical-align: middle"/>

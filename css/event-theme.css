@@ -10,7 +10,7 @@
  * as a gradient instead (used by the most recent decks).
  */
 :root {
-    --solidEventColor: #F29100;
+    --solidEventColor: #FFFF00;
 
     /* Optional gradient (overrides solid where consumed). */
     /* --gradientEventColor1: #FF1D16;
